@@ -1,0 +1,73 @@
+# =========================
+# Vivado Generated Files
+# =========================
+
+# 综合与实现产物
+*.jou
+*.log
+*.str
+*.zip
+*.pb
+*.wdb
+*.hwdef
+*.ip_user_files
+*.xpr.user
+*.cache
+*.runs
+*.sim
+*.hw
+*.gen
+*.srcs/sources_1/bd/*/ip/*
+
+# Reports
+*.rpt
+*.xml
+*.html
+*.txt
+
+# Bitstream & Outputs
+*.bit
+*.bin
+*.ltx
+*.mmi
+*.dcp
+
+# IP Generated
+*.xci
+*.xcix
+*.coe
+*.mif
+*.mem
+
+# Temporary files
+*.backup
+*.bak
+*.tmp
+*.swp
+
+# =========================
+# System Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# 只保留这些关键内容
+# =========================
+
+# 保留源代码
+!*.v
+!*.sv
+!*.vhd
+!*.vh
+!*.svh
+
+# 约束
+!*.xdc
+
+# Block Design 源
+!*.bd
+!*.tcl
+
+# IP 配置（可选保留）
+!*.xci

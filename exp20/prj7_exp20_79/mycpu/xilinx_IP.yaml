@@ -1,0 +1,47 @@
+TAG_RAM:
+  Category:
+    - Memories and Storage Elements
+    - RAMs & ROMs & BRAM
+    - Block Memory Generator
+  Options:
+    Basic:
+      Memory Type:
+        Single Port RAM
+      Write Enable:
+        Byte Write Enable: false
+    Port A Options:
+      Memory Size:
+        Depth: 256
+        Width: 21
+      Enable Port Type: Always Enabled
+      Port A Optional Output Registers:
+        Primitives Output Register: false
+        Core Output Register: false
+    Other Options:
+      Memory Initialization:
+        Fill Remaining Memory Locations: true
+        Remaining Memory Locations (Hex): 0
+
+DATA_Bank_RAM:
+  Category:
+    - Memories and Storage Elements
+    - RAMs & ROMs & BRAM
+    - Block Memory Generator
+  Options:
+    Basic:
+      Memory Type:
+        Single Port RAM
+      Write Enable:
+        Byte Write Enable: true
+    Port A Options:
+      Memory Size:
+        Depth: 256
+        Width: 32
+      Enable Port Type: Always Enabled
+      Port A Optional Output Registers:
+        Primitives Output Register: false
+        Core Output Register: false
+    Other Options:
+      Memory Initialization:
+        Fill Remaining Memory Locations: true
+        Remaining Memory Locations (Hex): 0
